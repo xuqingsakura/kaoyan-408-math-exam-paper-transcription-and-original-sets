@@ -1,0 +1,27 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local build/output artifacts
+build/
+dist/
+output/
+*.tmp
+*.bak
+*.log
+
+# Office lock/temporary files
+~$*
+*.laccdb
+
+# Local env/secrets
+.env
+.env.*
