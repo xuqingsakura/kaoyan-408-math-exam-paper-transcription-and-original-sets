@@ -14,7 +14,9 @@ description: 本技能是按考试大纲命题的考研 408 与考研数学（�
 当用户不是要求转录原卷，而是要求“学习近几年真题后出若干套差不多的模拟卷/专项卷”时，转入下文的**原创模拟卷命题模式**，并完整阅读 `references/mock-exam-blueprint.md`。
 
 - 若原创命题对象是**考研数学（一）/（二）**，还必须读取 `references/kaoyan-math-proposition-playbook.md`：内含现行 10+6+6 结构、模块分值、章节代码与数一/数二范围红线、题位配额、难度/答案分布、独立审校组织、双引擎排版、公式显示检查与换版经验。
+- 需要查看“出卷”最终成品应长什么样（408 全科/单科卷、数学全真卷、分章题、答案册的页面结构）时，读取 `references/proposition-examples.md`；其中的 6 张截图均来自实际最终 PDF 页面，可作为版式与结构样板。
 - 只要成品含大量数学/物理/工程公式（尤其 Word+PDF 双轨），还必须读取 `references/formula-display-qa.md`，执行源级兼容检查、Word OMML 数量守恒与结构断言、XeLaTeX 日志三零、逐页 PDF 渲染和高风险页目视检查。
+- 需要写质量记录/交付说明或补充 README 证据时，读取 `references/quality-evidence-examples.md`：其中给出实际成品页面截图（PDF、Word、长公式修复页）与“检查项 → 实测计数 → 修复与复验”的证据模板，避免空泛宣称。
 
 ## 核心原则
 

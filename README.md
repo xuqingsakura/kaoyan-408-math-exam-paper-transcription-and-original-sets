@@ -35,9 +35,14 @@
 ├─ LICENSE                                       # MIT License
 ├─ CHANGELOG.md                                  # 版本记录
 ├─ README.md
+├─ assets/
+│  ├─ examples/                                  # 408 与数学实际成品出卷页面截图
+│  └─ quality-evidence/                          # PDF/Word 公式与修复页质量证据截图
 └─ references/
    ├─ mock-exam-blueprint.md                     # 408 全科 + 四科单科模拟卷命题蓝图
    ├─ kaoyan-math-proposition-playbook.md        # 考研数学一/二命题、审校、成册实战手册
+   ├─ proposition-examples.md                    # 出卷示例截图与结构说明
+   ├─ quality-evidence-examples.md               # 质量证据截图、实测计数与写法模板
    ├─ formula-display-qa.md                      # Word OMML 与 XeLaTeX 公式显示专项校验
    ├─ quality-gate.md                            # 通用质量铁律与放行门槛
    ├─ qa-checklist.md                            # 转录/排版/公式校对清单
@@ -79,9 +84,39 @@
 4. **独立审校**：非作者逐题重解；答案/条件/重复/解析问题回改；换题重新验算。
 5. **成册与质检**：同一题库生成 DOCX/PDF；结构断言、公式专项、逐页渲染、元数据清理、SHA-256 清单与 ZIP 复验。
 
+## 出卷示例
+
+以下截图来自实际交付成品的最终 PDF 页面，不是示意图；示例项目按用户目标年份标注，具体题目、年份与数字随新任务更换。完整 6 张样张与逐图说明见 [references/proposition-examples.md](references/proposition-examples.md)。
+
+| 408 全科原创模拟卷 · 试题 | 408 全科原创模拟卷 · 答案与解析 |
+|---|---|
+| ![408 全科模拟卷试题](assets/examples/01-408-full-mock-exam.png) | ![408 全科模拟卷答案](assets/examples/02-408-full-mock-answer.png) |
+| **408 数据结构单科专项模拟卷 · 试题** | **考研数学一分章复习题 · 高数第 7 章重积分 · 试题** |
+| ![408 数据结构单科模拟卷](assets/examples/03-408-data-structure-exam.png) | ![数学一分章复习题](assets/examples/05-math1-chapter-exam.png) |
+
+样板中可以看到：408 全科卷 40 单选＋7 综合、代码等宽缩进、独立答案册与答案速查表；单科卷独立命题且分值对齐 45 分；数学分章题 4 选择（后续 2 填空＋2 解答）、章节题头与分值提示。数学一全真模拟卷试题与分章题答案样例见上述参考文档。
+
 ## 质量证据（来自实践项目）
 
 技能中的参考文档由真实完整项目沉淀，最近一次数学项目规模为 56 套 / 728 题 / 4 800 分、112 份 DOCX + 112 份 PDF（443 页）、16 866 个 OMML 公式对象；408 方向包含 10 套全科卷 + 40 套单科卷。参考文档把这些实践转化为可复用的检查项、避坑清单和完成门槛，而不是把某一次的题目收录进技能。
+
+### 真实成品页面截图
+
+| 最终 PDF 试题页（XeLaTeX） | Word 最终 DOCX 实际渲染试题页（原生 OMML） |
+|---|---|
+| ![最终 PDF 试题页](assets/quality-evidence/01-pdf-exam-page.png) | ![Word 试题页](assets/quality-evidence/04-word-exam-page.png) |
+| **最终 PDF 曲线曲面积分公式密集页** | **长公式拆行修复页（Overfull 归零）** |
+| ![PDF 公式密集页](assets/quality-evidence/03-pdf-multivariable-calculus.png) | ![长公式修复页](assets/quality-evidence/06-pdf-split-long-equation.png) |
+
+完整 6 张截图（含 PDF/Word 答案页）与逐图“对应检查”说明见 [references/quality-evidence-examples.md](references/quality-evidence-examples.md)。截图全部来自最终交付文件渲染，不是效果图。
+
+### 实测计数（示例项目；新项目须重新统计）
+
+- 题库：`OK: 56 files, 728 questions, 0 warnings`。
+- DOCX：`112 checked, 0 problem files`；公式专项 `112 docs; 16 866 OMML objects; 0 problem files`，无空公式/TeX 残留。
+- PDF：`112 checked, pages=443, 0 problem files`；公式专项 `missing 0; overfull_hbox 0; overfull_vbox 0; raw_tex_pages 0; bad_glyph_pages 0; problems 0`。
+- ZIP：228 条目，CRC 通过，逐条目 SHA-256 与磁盘一致；示例项目 `文件校验清单.json` 覆盖 227 个文件。
+- 以上是示例项目的实测输出，不是本技能的固定承诺；新项目请按相同方法重新校验并写入自己的质量记录。
 
 ## 适用范围与边界
 

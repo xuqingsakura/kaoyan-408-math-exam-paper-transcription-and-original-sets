@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [Unreleased]
+
+### Added
+
+- Real final-output screenshots for 408 and math exam papers in `assets/examples/`, plus `references/proposition-examples.md` with structural captions (408 full mock, 408 single-subject, math mock, math chapter review Q/A).
+- Real final-output quality evidence screenshots in `assets/quality-evidence/`, plus `references/quality-evidence-examples.md` with check-by-check captions, measured counts, and a quality-record writing template.
+
 ## [1.0.0] - 2027-01-01
 
 ### Added
