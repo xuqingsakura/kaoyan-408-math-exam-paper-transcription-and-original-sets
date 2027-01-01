@@ -98,7 +98,7 @@
 
 ## 质量证据（来自实践项目）
 
-技能中的参考文档由真实完整项目沉淀，最近一次数学项目规模为 56 套 / 728 题 / 4 800 分、112 份 DOCX + 112 份 PDF（443 页）、16 866 个 OMML 公式对象；408 方向包含 10 套全科卷 + 40 套单科卷。参考文档把这些实践转化为可复用的检查项、避坑清单和完成门槛，而不是把某一次的题目收录进技能。
+本仓库只保留可复用的方法、检查清单、模板与样板截图，不包含示例项目的题库、真题或成品文档。数学方向的截图和校验计数见 [references/quality-evidence-examples.md](references/quality-evidence-examples.md)；408 方向的命题体例与出卷截图见 [references/mock-exam-blueprint.md](references/mock-exam-blueprint.md) 和 [references/proposition-examples.md](references/proposition-examples.md)。示例中的规模与计数只对应那一次交付；新任务按当前考试大纲重新命题、重新校验。
 
 ### 真实成品页面截图
 
